@@ -10,7 +10,7 @@ It uses nothing but the standard library, reads only the file sitting
 next to it, and writes only under the output directory (never inside
 the repository). The copy is checked byte-for-byte with a SHA-256 digest
 before the program reports success, so the two grader runs produce
-identical bytes.
+identical bytes. Running it twice writes the same bytes twice.
 """
 
 import hashlib
